@@ -75,12 +75,29 @@
     main {
       max-width: 960px;
       margin: 0 auto;
-      padding: 48px 24px 72px;
+      padding: 40px 24px 72px;
     }
 
     .hero {
-      padding: 24px 0 56px;
+      padding: 16px 0 52px;
       border-bottom: 1px solid var(--border);
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .avatar {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--accent);
+      flex-shrink: 0;
     }
 
     .tag {
@@ -91,13 +108,13 @@
       padding: 6px 12px;
       border-radius: 999px;
       font-size: 0.85rem;
-      margin-bottom: 18px;
+      margin-bottom: 12px;
     }
 
     h1 {
-      font-size: clamp(2.1rem, 5vw, 3.4rem);
+      font-size: clamp(2.1rem, 5vw, 3.3rem);
       line-height: 1.1;
-      margin: 0 0 14px;
+      margin: 0;
     }
 
     .subtitle {
@@ -230,8 +247,13 @@
 
   <main>
     <div class="hero">
-      <div class="tag mono">&lt; Desenvolvimento Front-end /&gt;</div>
-      <h1>Olá, eu sou<br />Caroline da Paz Araújo</h1>
+      <div class="hero-top">
+        <img src="perfil.jpg.jpeg" alt="Foto de Caroline da Paz Araújo" class="avatar" />
+        <div>
+          <div class="tag mono">&lt; Desenvolvimento Front-end /&gt;</div>
+          <h1>Olá, eu sou<br />Caroline da Paz Araújo</h1>
+        </div>
+      </div>
       <p class="subtitle">
         Construindo interfaces organizadas, funcionais e acessíveis a partir dos projetos e desafios desenvolvidos no Programa Trilhas.
       </p>
